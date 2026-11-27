@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="LoaanLibrary/LoaanLibrary.csproj" />
+  <Project Path="LoanBookApp/LoanBookApp.csproj" />
+  <Project Path="LoanLibraryApi/LoanLibraryApi.csproj" Id="c43a6d21-cdc1-4d98-a1db-48491001139c" />
+</Solution>

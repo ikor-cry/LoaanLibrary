@@ -1,0 +1,42 @@
+﻿<Page x:Class="LoanBookApp.Pages.BookPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:LoanBookApp.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="BookPage">
+
+    <StackPanel>
+        <Label FontSize="22" FontWeight="Bold" Content="Книги"/>
+
+
+        <ScrollViewer Height="300">
+            <ItemsControl ItemsSource="{Binding}" x:Name="BookTable">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border CornerRadius="10" BorderBrush="Black" BorderThickness="1" Margin="10">
+                            <StackPanel>
+                                <TextBlock Width="100" FontSize="18" FontWeight="Bold" Text="{Binding Title}" Margin="5"/>
+                                <TextBlock Width="100" FontSize="13" FontWeight="Bold" Text="{Binding Author}"/>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Width="100" FontSize="13" FontWeight="Bold" Text="{Binding Genre}"/>
+                                    <TextBlock Width="100" FontSize="13" FontWeight="Bold" Text="{Binding PublishYear}" Margin="5"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+    </StackPanel>
+</Page>
